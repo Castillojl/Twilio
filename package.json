@@ -3,9 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/sync-tunnel.mjs",
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "sync-tunnel": "node scripts/sync-tunnel.mjs"
   },
   "dependencies": {
     "@twilio/voice-sdk": "^2.11.3",
