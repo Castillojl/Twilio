@@ -5,7 +5,7 @@ export type CallerId = {
 
 // Read caller IDs from TWILIO_CALLER_IDS in .env.local.
 // Format: "Label=+15551234567,Label=+15551234568"
-// Example: TWILIO_CALLER_IDS=Me=+15551234567,Wife=+15551234568,Mom=+15551234569,Office=+15551234570
+// Example: TWILIO_CALLER_IDS=Home=+15551234567,Cell=+15551234568,Work=+15551234569
 export function getCallerIds(): CallerId[] {
   const raw = process.env.TWILIO_CALLER_IDS;
   if (!raw) {
